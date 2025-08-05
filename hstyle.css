@@ -1,0 +1,218 @@
+* {
+     font-family: "Outfit", sans-serif;
+
+}
+
+:root {
+     --brownclr: rgb(217, 156, 70);
+}
+
+#contactbtn {
+     background-color: var(--brownclr);
+     color: white;
+     /* border-radius: 20px; */
+}
+
+#contactbtn:hover {
+     background-color: white;
+     color: var(--brownclr);
+     border-color: var(--brownclr);
+}
+
+@media(max-width:992px) {
+     #navbarSupportedContent {
+          text-align: center;
+     }
+
+     .nav-item i {
+          margin: 15px;
+     }
+}
+
+#memmu,
+i {
+     color: var(--brownclr);
+     font-weight: 800;
+     font-size: 20px;
+}
+
+#order-btn {
+     margin-top: 98%;
+     position: fixed;
+     bottom: 20px;
+     left: 52%;
+     transform: translateX(-50%);
+     z-index: 1050;
+     padding: 12px 24px;
+     font-size: 16px;
+     border-radius: 8px;
+     background-color: var(--brownclr);
+     color: white;
+     margin-bottom: 50px;
+     /* border-radius: 20px; */
+}
+
+#order-btn:hover {
+     background-color: white;
+     color: var(--brownclr);
+     border-color: var(--brownclr);
+}
+
+#main {
+     width: 100%;
+     height: 80vh;
+     background-repeat: no-repeat;
+     background-size: cover;
+     /* background-position: center; */
+     background-image: url(https://plus.unsplash.com/premium_photo-1661962305366-0c62646fd249?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8cmVzdGF1cmFudCUyMGJhY2tncm91bmR8ZW58MHx8MHx8fDA%3D);
+
+}
+#welcome {
+     text-align: center;
+     justify-content: center;
+     margin-top: 60px;
+     padding-left: 5%;
+     padding-bottom: 68px;
+
+}
+#welcome h1 {
+     margin-top: 35px;
+     font-size: 70px;
+     font-weight: 800;
+     color: rgb(255, 197, 115);
+}
+#welcome p{
+     margin: 45px;
+      font-size: 30px;
+     font-weight: 600;
+     color: rgb(230, 226, 226);
+}
+.clr{
+     background-color: rgba(24, 24, 24, 0.584);
+}
+#contactbtn1{
+     background-color: var(--brownclr);
+     color: white;
+     font-size: 20px;
+     font-weight: 600;
+     padding: 20px 50px;
+}
+#contactbtn1:hover {
+     background-color: white;
+     color: var(--brownclr);
+     border-color: var(--brownclr);
+}
+@media(max-width:992px) {
+     /* #welcome h4 {
+     font-size: 30px;
+     font-weight: 900;
+     
+} */
+#welcome h1 {
+     padding-right:30px;
+     font-size: 18px;
+     font-weight: 800;
+    
+}
+#welcome p {
+      /* padding-left:20px; */
+     font-size: 24px;
+     font-weight: 800;
+     /* color: rgb(253, 254, 254); */
+     
+}
+#contactbtn1{
+     background-color: var(--brownclr);
+     color: white;
+     font-size: 10px;
+     font-weight: 600;
+     padding: 15px 30px;
+}
+.clr{
+     background-color: rgba(24, 24, 24, 0.584);
+     height: 675px;
+}
+}
+.smalldiv{
+     background-color: rgba(203, 14, 14, 0.855);
+     color: white;
+     width: 100%;
+     height:50px;
+     bottom: 0;
+     
+}
+.smalldiv p{
+     font-size: 16px;
+     font-weight: 800;
+     padding-top: 15px;
+}
+@media(max-width:992px) {
+     #rowed{
+          gap: 20px;
+     }
+     #lines i{
+          display: none;
+     }
+}
+
+
+
+
+.menu-img-hover {
+  cursor: pointer;
+}
+.menu-img-hover .hover-text {
+  background: rgba(0,0,0,0.7);
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: none;
+}
+.menu-img-hover:hover .hover-text {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.col i{
+     color: rgb(248, 230, 25);
+     font-size: small;
+     
+}
+#contactbtn2{
+     
+     background-color: white;
+     color:var(--brownclr);
+     border-color: var(--brownclr);
+     font-size: 20px;
+     font-weight: 600;
+     padding: 10px 30px;
+}
+#contactbtn2 a{
+     text-decoration: none;
+     color: var(--brownclr);
+}
+
+
+@media(max-width:992px) {
+     #pp2{
+         font-size: 11px; 
+     }
+     #carousel-inner2{
+          height: 280px;
+          width: 100%;
+     }
+     #pr4{
+          font-size: 11px;
+     }
+     #mapp{
+          width: 320px;
+          height: 180px;
+     }
+}
+#iimg{
+     width: 130px;
+     height: 60px;
+     margin-left: 150px;
+}
+#footerr{
+     background-color: rgba(128, 128, 128, 0.685);
+}
